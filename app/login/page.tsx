@@ -1,6 +1,6 @@
 import { UserFrom } from '~/components/login/user-from'
 import Image from 'next/image'
-import favicon from '~/public/favicon.svg'
+import favicon from '~/public/icon.jpg'
 import { getTranslations } from 'next-intl/server'
 
 export default async function Login() {

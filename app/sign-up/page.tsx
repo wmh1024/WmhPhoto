@@ -1,5 +1,5 @@
 import Image from 'next/image'
-import favicon from '~/public/favicon.svg'
+import favicon from '~/public/icon.jpg'
 import { SignUpForm } from '~/components/sign-up/sign-up-from'
 import { checkUserExists } from '~/server/db/query/users'
 import { redirect } from 'next/navigation'

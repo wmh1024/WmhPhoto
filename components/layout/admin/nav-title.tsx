@@ -11,7 +11,7 @@ import {
   SidebarMenuItem,
 } from '~/components/ui/sidebar'
 import Image from 'next/image'
-import favicon from '~/public/favicon.svg'
+import favicon from '~/public/icon.jpg'
 import { useRouter } from 'next-nprogress-bar'
 
 export function NavTitle() {
