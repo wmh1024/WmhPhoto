@@ -56,7 +56,7 @@ export default function TopNav(props: Readonly<AlbumDataProps>) {
             href="/"
             className="shrink-0 text-base font-semibold text-foreground hover:opacity-80 transition-opacity"
           >
-            {props.title || 'PicImpact'}
+            {props.title || 'WmhPhoto'}
           </Link>
 
           {/* Center: Album tabs */}

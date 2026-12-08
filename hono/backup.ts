@@ -37,7 +37,7 @@ function createInvalidJsonPreview(message: string): BackupPreviewData {
 }
 
 function getUtcFileName() {
-  return `picimpact-backup-v1-${new Date().toISOString().replace(/:/g, '-')}.json`
+  return `wmhphoto-backup-v1-${new Date().toISOString().replace(/:/g, '-')}.json`
 }
 
 function rethrowBackupError(error: unknown): never {

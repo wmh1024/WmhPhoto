@@ -45,7 +45,7 @@ export default function Authenticator() {
     }
     const { data, error } = await authClient.twoFactor.enable({
       password: password,
-      issuer: 'PicImpact',
+      issuer: 'WmhPhoto',
     })
 
     if (error) {

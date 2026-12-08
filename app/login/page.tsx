@@ -31,7 +31,7 @@ export default async function Login() {
                   height={36}
                 />
               </div>
-              <h1 className="font-display text-3xl font-semibold">PicImpact</h1>
+              <h1 className="font-display text-3xl font-semibold">WmhPhoto</h1>
             </div>
             <p className="text-sm text-muted-foreground">{t('signInDescription', { defaultValue: 'Sign in to continue' })}</p>
           </div>

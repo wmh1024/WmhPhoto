@@ -13,7 +13,7 @@ jobs:
     name: Running Compile Next Multi-arch Docker Main Image
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout PicImpact
+      - name: Checkout WmhPhoto
         uses: actions/checkout@v4
       - name: Resolve build SHA
         id: sha
@@ -41,5 +41,5 @@ jobs:
           # Also tag with the commit so the pushed image is identifiable, and the
           # running container reports the same value at GET /api/public/version.
           tags: |
-            ${{ secrets.DOCKERHUB_USERNAME }}/picimpact:latest
-            ${{ secrets.DOCKERHUB_USERNAME }}/picimpact:git-${{ steps.sha.outputs.short }}
+            ${{ secrets.DOCKERHUB_USERNAME }}/wmhphoto:latest
+            ${{ secrets.DOCKERHUB_USERNAME }}/wmhphoto:git-${{ steps.sha.outputs.short }}

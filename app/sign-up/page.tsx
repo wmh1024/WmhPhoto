@@ -39,7 +39,7 @@ export default async function SignUp() {
                   height={36}
                 />
               </div>
-              <h1 className="font-display text-3xl font-semibold">PicImpact</h1>
+              <h1 className="font-display text-3xl font-semibold">WmhPhoto</h1>
             </div>
             <p className="text-sm text-muted-foreground">{t('signUpDescription', { defaultValue: 'Create your account to get started' })}</p>
           </div>

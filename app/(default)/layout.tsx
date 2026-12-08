@@ -18,7 +18,7 @@ export default async function DefaultLayout({
   const getTitle = async () => {
     'use server'
     const rows = await cachedConfigsByKeys(['custom_title'])
-    return toCustomInfo(rows).customTitle || 'PicImpact'
+    return toCustomInfo(rows).customTitle || 'WmhPhoto'
   }
 
   const data: AlbumType[] = await getData()

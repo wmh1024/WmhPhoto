@@ -1,8 +1,8 @@
-# PicImpact Full UI Redesign — Implementation Plan
+# WmhPhoto Full UI Redesign — Implementation Plan
 
 > **For Claude:** REQUIRED SUB-SKILL: Use superpowers:executing-plans to implement this plan task-by-task.
 
-**Goal:** Redesign PicImpact's entire UI inspired by Afilmory — immersive masonry gallery, fullscreen photo viewer with inspector panel, split-screen auth, and streamlined admin.
+**Goal:** Redesign WmhPhoto's entire UI inspired by Afilmory — immersive masonry gallery, fullscreen photo viewer with inspector panel, split-screen auth, and streamlined admin.
 
 **Architecture:** 4 independent phases. Each phase is a PR-ready deliverable. Phases modify different page areas with minimal overlap.
 
@@ -33,7 +33,7 @@ A fixed top navigation bar with blur background:
   <nav className="relative flex h-12 items-center justify-between px-4">
     {/* Left: Site name */}
     <Link href="/" className="font-display text-lg font-semibold">
-      {config.title || 'PicImpact'}
+      {config.title || 'WmhPhoto'}
     </Link>
 
     {/* Center: Album tabs (horizontal scroll on mobile) */}

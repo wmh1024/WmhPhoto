@@ -10,7 +10,7 @@ import type { Config } from '~/types'
 /**
  * Which storage backend the image-preprocessing pipeline uploads variants to.
  *
- * PicImpact has no global "active backend" — each upload picks one client-side
+ * WmhPhoto has no global "active backend" — each upload picks one client-side
  * and only the final URL is stored, with no per-image record of the backend.
  * The variant pipeline therefore needs one explicit target: the admin sets the
  * `variant_storage` config to `s3` or `r2`; an empty value disables the variant

@@ -3,7 +3,7 @@ import { getSessionCookie } from 'better-auth/cookies'
 
 export async function proxy(request: NextRequest) {
   const sessionCookie = getSessionCookie(request, {
-    cookiePrefix: 'pic-impact'
+    cookiePrefix: 'wmhphoto'
   })
   if (request.nextUrl.pathname.startsWith('/api/v1') && !sessionCookie) {
     return Response.json(

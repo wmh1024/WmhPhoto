@@ -167,7 +167,7 @@ export const createButtonStore = (
         }))
       }),
       {
-        name: 'pic-impact-button-storage', // name of the item in the storage (must be unique)
+        name: 'wmhphoto-button-storage', // name of the item in the storage (must be unique)
         storage: createJSONStorage(() => localStorage), // (optional) by default, 'localStorage' is used
         skipHydration: true,
       },

@@ -1,4 +1,4 @@
-# PicImpact
+# WmhPhoto
 
 Self-deployable photography portfolio website built with Next.js 16 + Hono.js + PostgreSQL.
 

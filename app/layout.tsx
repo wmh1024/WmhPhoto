@@ -37,11 +37,11 @@ export async function generateMetadata(): Promise<Metadata> {
   ])
   const info = toCustomInfo(rows)
 
-  const title = info.customTitle || 'PicImpact'
+  const title = info.customTitle || 'WmhPhoto'
   const author = info.customAuthor
   const description = author
-    ? `${author}'s photography portfolio — powered by PicImpact`
-    : 'A photography portfolio powered by PicImpact'
+    ? `${author}'s photography portfolio — powered by WmhPhoto`
+    : 'A photography portfolio powered by WmhPhoto'
 
   return {
     metadataBase: process.env.BETTER_AUTH_URL ? new URL(process.env.BETTER_AUTH_URL) : null,
@@ -63,7 +63,7 @@ export async function generateMetadata(): Promise<Metadata> {
     appleWebApp: {
       capable: true,
       statusBarStyle: 'default',
-      title: 'PicImpact',
+      title: 'WmhPhoto',
     }
   }
 }
@@ -109,7 +109,7 @@ export default async function RootLayout({
       <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
       <meta name="apple-mobile-web-app-capable" content="yes" />
       <meta name="apple-mobile-web-app-status-bar-style" content="default" />
-      <meta name="apple-mobile-web-app-title" content="PicImpact" />
+      <meta name="apple-mobile-web-app-title" content="WmhPhoto" />
     </head>
     <body>
     <NextIntlClientProvider messages={messages}>

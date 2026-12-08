@@ -6,7 +6,7 @@
  * @license MIT
  * @author Afilmory Team
  *
- * Adapted for PicImpact: converted from JS to TS
+ * Adapted for WmhPhoto: converted from JS to TS
  */
 
 // @ts-nocheck

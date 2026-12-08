@@ -8,7 +8,7 @@
  * @license MIT
  * @author Afilmory Team
  *
- * Adapted for PicImpact with modifications:
+ * Adapted for WmhPhoto with modifications:
  * - Simplified DebugInfo component (inlined)
  * - Adjusted for Next.js/React 19 compatibility
  */

@@ -19,7 +19,7 @@ export default async function ThemeAlbumLayout({
   const getTitle = async () => {
     'use server'
     const rows = await cachedConfigsByKeys(['custom_title'])
-    return toCustomInfo(rows).customTitle || 'PicImpact'
+    return toCustomInfo(rows).customTitle || 'WmhPhoto'
   }
 
   const dataList: AlbumType[] = await getData()

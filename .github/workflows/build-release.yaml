@@ -10,7 +10,7 @@ jobs:
     name: Running Compile Next Multi-arch Docker Release Image
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout PicImpact
+      - name: Checkout WmhPhoto
         uses: actions/checkout@v4
       - name: Get Version
         id: get_version
@@ -33,4 +33,4 @@ jobs:
           file: ./Dockerfile
           platforms: linux/amd64,linux/arm64
           push: true
-          tags: ${{ secrets.DOCKERHUB_USERNAME }}/picimpact:${{ steps.get_version.outputs.VERSION }}
+          tags: ${{ secrets.DOCKERHUB_USERNAME }}/wmhphoto:${{ steps.get_version.outputs.VERSION }}

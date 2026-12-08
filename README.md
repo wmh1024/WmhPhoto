@@ -1,13 +1,13 @@
 <h1 align="center">
 <img width="28" src="./public/maskable-icon.png">
-PicImpact
+WmhPhoto
 </h1>
 
 <p align="center">
-  <a href="https://github.com/besscroft/PicImpact/blob/main/LICENSE"><img src="https://img.shields.io/github/license/besscroft/PicImpact?style=flat-square" alt="License"></a>
-  <a href="https://github.com/besscroft/PicImpact/actions/workflows/eslint.yaml"><img src="https://github.com/besscroft/PicImpact/actions/workflows/eslint.yaml/badge.svg" alt="ESLint"></a>
-  <a href="https://github.com/besscroft/PicImpact/actions/workflows/build-main.yaml"><img src="https://github.com/besscroft/PicImpact/actions/workflows/build-main.yaml/badge.svg" alt="Docker Build"></a>
-  <img src="https://img.shields.io/github/repo-size/besscroft/PicImpact?style=flat-square&color=328657" alt="Repo Size">
+  <a href="https://github.com/wmh1024/WmhPhoto/blob/main/LICENSE"><img src="https://img.shields.io/github/license/wmh1024/WmhPhoto?style=flat-square" alt="License"></a>
+  <a href="https://github.com/wmh1024/WmhPhoto/actions/workflows/eslint.yaml"><img src="https://github.com/wmh1024/WmhPhoto/actions/workflows/eslint.yaml/badge.svg" alt="ESLint"></a>
+  <a href="https://github.com/wmh1024/WmhPhoto/actions/workflows/build-main.yaml"><img src="https://github.com/wmh1024/WmhPhoto/actions/workflows/build-main.yaml/badge.svg" alt="Docker Build"></a>
+  <img src="https://img.shields.io/github/repo-size/wmh1024/WmhPhoto?style=flat-square&color=328657" alt="Repo Size">
 </p>
 
 <p align="center">
@@ -18,7 +18,7 @@ PicImpact
 
 ## 简体中文
 
-PicImpact 是一个支持自部署的摄影作品展示网站，基于 Next.js + Hono.js 开发。
+WmhPhoto 是一个支持自部署的摄影作品展示网站，基于 Next.js + Hono.js 开发。
 
 ### 功能特性
 
@@ -44,7 +44,7 @@ PicImpact 是一个支持自部署的摄影作品展示网站，基于 Next.js +
 
 > 我们推荐当新版本发布时您再进行版本更新！
 
-<a href="https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fbesscroft%2FPicImpact&env=DATABASE_URL,BETTER_AUTH_SECRET,BETTER_AUTH_PASSKEY_RP_ID,BETTER_AUTH_PASSKEY_RP_NAME"><img src="https://vercel.com/button" alt="Deploy with Vercel"/></a>
+<a href="https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fwmh1024%2FWmhPhoto&env=DATABASE_URL,BETTER_AUTH_SECRET,BETTER_AUTH_PASSKEY_RP_ID,BETTER_AUTH_PASSKEY_RP_NAME"><img src="https://vercel.com/button" alt="Deploy with Vercel"/></a>
 
 | Key | 备注 |
 |-----|------|
@@ -53,7 +53,7 @@ PicImpact 是一个支持自部署的摄影作品展示网站，基于 Next.js +
 | BETTER_AUTH_SECRET | 权限机密，执行 `npx auth secret` 生成随机字符串 |
 | BETTER_AUTH_URL | 访问地址，如：`https://example.com` |
 | BETTER_AUTH_PASSKEY_RP_ID | Passkey 依赖方标识符，填写您的域名，如：`example.com` |
-| BETTER_AUTH_PASSKEY_RP_NAME | Passkey 依赖方名称，如：`PicImpact` |
+| BETTER_AUTH_PASSKEY_RP_NAME | Passkey 依赖方名称，如：`WmhPhoto` |
 
 > Vercel 部署将 `Build Command` 设置为 `pnpm run build:vercel`，Node.js 自行部署使用 `pnpm run build:node`。
 >
@@ -64,7 +64,7 @@ PicImpact 是一个支持自部署的摄影作品展示网站，基于 Next.js +
 ### 本地开发
 
 ```shell
-git clone https://github.com/besscroft/PicImpact.git
+git clone https://github.com/wmh1024/WmhPhoto.git
 pnpm i
 pnpm run dev
 ```
@@ -83,7 +83,7 @@ pnpm run dev
 
 ## English
 
-PicImpact is a self-deployable photography portfolio website built with Next.js + Hono.js.
+WmhPhoto is a self-deployable photography portfolio website built with Next.js + Hono.js.
 
 ### Features
 
@@ -107,7 +107,7 @@ PicImpact is a self-deployable photography portfolio website built with Next.js 
 
 Click the button below to deploy to Vercel. **Set `Build Command` to `pnpm run build:vercel`**.
 
-<a href="https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fbesscroft%2FPicImpact&env=DATABASE_URL,BETTER_AUTH_SECRET,BETTER_AUTH_PASSKEY_RP_ID,BETTER_AUTH_PASSKEY_RP_NAME"><img src="https://vercel.com/button" alt="Deploy with Vercel"/></a>
+<a href="https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fwmh1024%2FWmhPhoto&env=DATABASE_URL,BETTER_AUTH_SECRET,BETTER_AUTH_PASSKEY_RP_ID,BETTER_AUTH_PASSKEY_RP_NAME"><img src="https://vercel.com/button" alt="Deploy with Vercel"/></a>
 
 | Key | Description |
 |-----|-------------|
@@ -116,14 +116,14 @@ Click the button below to deploy to Vercel. **Set `Build Command` to `pnpm run b
 | BETTER_AUTH_SECRET | Auth secret, generate with `npx auth secret` |
 | BETTER_AUTH_URL | App URL, e.g., `https://example.com` |
 | BETTER_AUTH_PASSKEY_RP_ID | Passkey relying party ID (your domain, e.g., `example.com`) |
-| BETTER_AUTH_PASSKEY_RP_NAME | Passkey relying party name (e.g., `PicImpact`) |
+| BETTER_AUTH_PASSKEY_RP_NAME | Passkey relying party name (e.g., `WmhPhoto`) |
 
 For more details, see the [documentation](https://pic-docs.ziyume.com).
 
 ### Local Development
 
 ```shell
-git clone https://github.com/besscroft/PicImpact.git
+git clone https://github.com/wmh1024/WmhPhoto.git
 pnpm i
 pnpm run dev
 ```
@@ -142,7 +142,7 @@ pnpm run dev
 
 ## 日本語
 
-PicImpact は、Next.js + Hono.js で構築されたセルフデプロイ可能な写真ポートフォリオサイトです。
+WmhPhoto は、Next.js + Hono.js で構築されたセルフデプロイ可能な写真ポートフォリオサイトです。
 
 ### 機能
 
@@ -166,7 +166,7 @@ PicImpact は、Next.js + Hono.js で構築されたセルフデプロイ可能�
 
 以下のボタンで Vercel にデプロイできます。**`Build Command` を `pnpm run build:vercel` に設定してください。**
 
-<a href="https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fbesscroft%2FPicImpact&env=DATABASE_URL,BETTER_AUTH_SECRET,BETTER_AUTH_PASSKEY_RP_ID,BETTER_AUTH_PASSKEY_RP_NAME"><img src="https://vercel.com/button" alt="Deploy with Vercel"/></a>
+<a href="https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fwmh1024%2FWmhPhoto&env=DATABASE_URL,BETTER_AUTH_SECRET,BETTER_AUTH_PASSKEY_RP_ID,BETTER_AUTH_PASSKEY_RP_NAME"><img src="https://vercel.com/button" alt="Deploy with Vercel"/></a>
 
 | Key | 説明 |
 |-----|------|
@@ -175,14 +175,14 @@ PicImpact は、Next.js + Hono.js で構築されたセルフデプロイ可能�
 | BETTER_AUTH_SECRET | 認証シークレット、`npx auth secret` で生成 |
 | BETTER_AUTH_URL | アプリの URL、例：`https://example.com` |
 | BETTER_AUTH_PASSKEY_RP_ID | Passkey の RP ID（ドメイン名、例：`example.com`） |
-| BETTER_AUTH_PASSKEY_RP_NAME | Passkey の RP 名（例：`PicImpact`） |
+| BETTER_AUTH_PASSKEY_RP_NAME | Passkey の RP 名（例：`WmhPhoto`） |
 
 詳細は[ドキュメント](https://pic-docs.ziyume.com)をご覧ください。
 
 ### ローカル開発
 
 ```shell
-git clone https://github.com/besscroft/PicImpact.git
+git clone https://github.com/wmh1024/WmhPhoto.git
 pnpm i
 pnpm run dev
 ```
@@ -201,9 +201,9 @@ pnpm run dev
 
 ## Contributing
 
-[New Ideas & Bug Reports](https://github.com/besscroft/PicImpact/issues/new) | [Fork & Pull Request](https://github.com/besscroft/PicImpact/fork)
+[New Ideas & Bug Reports](https://github.com/wmh1024/WmhPhoto/issues/new) | [Fork & Pull Request](https://github.com/wmh1024/WmhPhoto/fork)
 
-PicImpact welcomes all contributions including improvements, new features, documentation, and bug reports.
+WmhPhoto welcomes all contributions including improvements, new features, documentation, and bug reports.
 
 ## Browser Support
 
@@ -224,4 +224,4 @@ WebGL image viewer based on [Afilmory](https://github.com/Afilmory/afilmory) `we
 
 ## License
 
-PicImpact is open source software licensed as [MIT](https://github.com/besscroft/PicImpact/blob/main/LICENSE).
+WmhPhoto is open source software licensed as [MIT](https://github.com/wmh1024/WmhPhoto/blob/main/LICENSE).

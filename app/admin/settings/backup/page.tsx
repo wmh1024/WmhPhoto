@@ -65,7 +65,7 @@ function createLocalPreview(message: string): BackupPreviewData {
 
 function parseFileName(contentDisposition: string | null) {
   if (!contentDisposition) {
-    return 'picimpact-backup-v1.json'
+    return 'wmhphoto-backup-v1.json'
   }
 
   const encodedMatch = contentDisposition.match(/filename\*=UTF-8''([^;]+)/i)
@@ -74,7 +74,7 @@ function parseFileName(contentDisposition: string | null) {
   }
 
   const match = contentDisposition.match(/filename="?([^"]+)"?/i)
-  return match?.[1] ?? 'picimpact-backup-v1.json'
+  return match?.[1] ?? 'wmhphoto-backup-v1.json'
 }
 
 function StatItem({

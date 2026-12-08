@@ -5,12 +5,12 @@ import { fetchContributors } from '~/lib/github/get-contributors'
 import { EvervaultCard, Icon } from '~/components/ui/origin/evervault-card'
 
 export default async function About() {
-  const contributors = await fetchContributors('besscroft', 'PicImpact')
+  const contributors = await fetchContributors('besscroft', 'WmhPhoto')
 
   return (
     <div className="flex flex-col space-y-4 h-full flex-1 w-full mx-auto items-center p-2">
       <Link
-        href="https://github.com/besscroft/PicImpact"
+        href="https://github.com/wmh1024/WmhPhoto"
         target="_blank"
       >
         <Image
@@ -21,7 +21,7 @@ export default async function About() {
           height={64}
         />
       </Link>
-      <span className="select-none">PicImpact 是一个支持自部署的摄影作品展示网站，基于 Next.js + Hono.js 开发。</span>
+      <span className="select-none">WmhPhoto 是一个支持自部署的摄影作品展示网站，基于 Next.js + Hono.js 开发。</span>
       {contributors === null ? (
         <p className="text-sm text-muted-foreground">
           暂时无法加载贡献者信息，请稍后再试。

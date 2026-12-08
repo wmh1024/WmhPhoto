@@ -25,7 +25,7 @@ WORKDIR /app
 #   install before the query engine is fetched)
 RUN cat > package.json <<'EOF'
 {
-  "name": "picimpact-runner-base",
+  "name": "wmhphoto-runner-base",
   "private": true,
   "packageManager": "pnpm@9.15.9",
   "pnpm": {
@@ -43,7 +43,7 @@ WORKDIR /app
 COPY --from=deps /app/node_modules ./node_modules
 COPY . .
 
-RUN AUTH_SECRET=pic-impact export NODE_OPTIONS=--openssl-legacy-provider && npm install -g corepack@latest && corepack enable pnpm && pnpm run prisma:generate && pnpm run build
+RUN AUTH_SECRET=wmhphoto export NODE_OPTIONS=--openssl-legacy-provider && npm install -g corepack@latest && corepack enable pnpm && pnpm run prisma:generate && pnpm run build
 
 FROM base AS runner
 

@@ -205,7 +205,7 @@ function buildWarnings(envelope: BackupEnvelopeV1) {
   ]
 
   if (envelope.source.orm === 'unknown') {
-    warnings.push('The backup source ORM is marked as unknown; import still uses the versioned PicImpact contract.')
+    warnings.push('The backup source ORM is marked as unknown; import still uses the versioned WmhPhoto contract.')
   }
 
   return warnings

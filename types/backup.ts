@@ -1,4 +1,4 @@
-export const BACKUP_FORMAT = 'picimpact-backup' as const
+export const BACKUP_FORMAT = 'wmhphoto-backup' as const
 export const BACKUP_VERSION_V1 = 1 as const
 
 export type BackupOrm = 'prisma' | 'drizzle' | 'unknown'

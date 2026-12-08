@@ -1,6 +1,6 @@
 # Multi-replica deployment
 
-PicImpact can run as multiple replicas behind a load balancer (e.g. several Node
+WmhPhoto can run as multiple replicas behind a load balancer (e.g. several Node
 containers or a Kubernetes Deployment with `replicas > 1`). Most state is already
 shared and safe across replicas:
 

@@ -7,7 +7,7 @@ export const dynamic = 'force-dynamic'
 
 export async function generateMetadata() {
   const rows = await cachedConfigsByKeys(['custom_title'])
-  const siteTitle = toCustomInfo(rows).customTitle || 'PicImpact'
+  const siteTitle = toCustomInfo(rows).customTitle || 'WmhPhoto'
   return {
     title: `Map | ${siteTitle}`,
   }

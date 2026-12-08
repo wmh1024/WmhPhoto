@@ -6,7 +6,7 @@
  * @license MIT
  * @author Afilmory Team
  *
- * Adapted for PicImpact with modifications:
+ * Adapted for WmhPhoto with modifications:
  * - Changed Worker loading method for Next.js compatibility
  * - Minor type fixes
  */
