@@ -22,7 +22,6 @@ import { SquareTerminalIcon } from '~/components/icons/square-terminal'
 import { UploadIcon } from '~/components/icons/upload'
 import { LayersIcon } from '~/components/icons/layers'
 import { GalleryThumbnailsIcon } from '~/components/icons/gallery-thumbnails'
-import { GithubIcon } from '~/components/icons/github'
 import { FrameIcon } from '~/components/icons/frame'
 import { ShieldCheckIcon } from '~/components/icons/shield-check'
 import { CogIcon } from '~/components/icons/cog'
@@ -64,11 +63,6 @@ export function AppSidebar({ ...props }: React.ComponentProps<typeof Sidebar>) {
         title: t('Link.tasks'),
         url: '/admin/tasks',
         icon: ListTodoIcon,
-      },
-      {
-        title: t('Link.about'),
-        url: '/admin/about',
-        icon: GithubIcon,
       },
     ],
     projects: {

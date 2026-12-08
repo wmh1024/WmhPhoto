@@ -6,11 +6,10 @@ import useSWR from 'swr'
 import { useSwrHydrated } from '~/hooks/use-swr-hydrated.ts'
 import { useTranslations } from 'next-intl'
 import type { GalleryDisplayConfig, ImageType } from '~/types'
-import { useState, useCallback, useEffect, useRef, useMemo, useTransition } from 'react'
+import { useState, useEffect, useMemo } from 'react'
 import MasonryPhotoItem from '~/components/gallery/masonry-photo-item'
 import VirtualMasonry from '~/components/gallery/virtual-masonry.tsx'
 import InfiniteScroll from '~/components/ui/origin/infinite-scroll.tsx'
-import FloatingFilterBall from '~/components/album/floating-filter-ball.tsx'
 import { Skeleton } from '~/components/ui/skeleton'
 
 // How many leading items load eagerly (priority) rather than lazily. Sized to
@@ -73,19 +72,13 @@ function MasonrySkeletonGrid() {
 }
 
 export default function DefaultGallery(props : Readonly<ImageHandleProps>) {
-  const [selectedCamera, setSelectedCamera] = useState('')
-  const [selectedLens, setSelectedLens] = useState('')
-  // Debounced filter values for API requests
-  const [debouncedCamera, setDebouncedCamera] = useState('')
-  const [debouncedLens, setDebouncedLens] = useState('')
-  const [, startTransition] = useTransition()
-  // Use SWR Infinite for paginated data with filter support - use debounced values
+  // Use SWR Infinite for paginated data.
   const { data, isValidating, size, setSize } = useSWRInfinite(
     (index) => {
-      return [`client-${props.args}-${index}-${props.album}-${debouncedCamera}-${debouncedLens}`, index]
+      return [`client-${props.args}-${index}-${props.album}`, index]
     },
     ([, index]) => {
-      return props.handle(index + 1, props.album, debouncedCamera || undefined, debouncedLens || undefined)
+      return props.handle(index + 1, props.album)
     },
     {
       revalidateOnFocus: false,
@@ -95,10 +88,10 @@ export default function DefaultGallery(props : Readonly<ImageHandleProps>) {
     }
   )
 
-  // Use SWR for page total with filter support - use debounced values
+  // Use SWR for page total.
   const { data: pageTotal } = useSWR(
-    [`pageTotal-${props.args}-${props.album}`, debouncedCamera, debouncedLens],
-    () => props.totalHandle(props.album, debouncedCamera || undefined, debouncedLens || undefined),
+    [`pageTotal-${props.args}-${props.album}`],
+    () => props.totalHandle(props.album),
     {
       revalidateOnFocus: false,
       revalidateIfStale: false,
@@ -140,44 +133,6 @@ export default function DefaultGallery(props : Readonly<ImageHandleProps>) {
     }
   }, [variantBaseUrl])
 
-  // Reset pagination when debounced filters change - SWR key change will auto-refetch
-  const prevFiltersRef = useRef({ camera: '', lens: '' })
-
-  // Debounce filter changes
-  useEffect(() => {
-    const timer = setTimeout(() => {
-      startTransition(() => {
-        setDebouncedCamera(selectedCamera)
-        setDebouncedLens(selectedLens)
-      })
-    }, 150)
-    return () => clearTimeout(timer)
-  }, [selectedCamera, selectedLens])
-
-  useEffect(() => {
-    const prev = prevFiltersRef.current
-    if (prev.camera !== debouncedCamera || prev.lens !== debouncedLens) {
-      prevFiltersRef.current = { camera: debouncedCamera, lens: debouncedLens }
-      // Only reset size, SWR will auto-refetch due to key change
-      if (size > 1) {
-        setSize(1)
-      }
-    }
-  }, [debouncedCamera, debouncedLens, size, setSize])
-
-  const handleCameraChange = useCallback((camera: string) => {
-    setSelectedCamera(camera)
-  }, [])
-
-  const handleLensChange = useCallback((lens: string) => {
-    setSelectedLens(lens)
-  }, [])
-
-  const handleReset = useCallback(() => {
-    setSelectedCamera('')
-    setSelectedLens('')
-  }, [])
-
   return (
     <>
       <InfiniteScroll
@@ -204,15 +159,6 @@ export default function DefaultGallery(props : Readonly<ImageHandleProps>) {
           </div>
         )}
       </InfiniteScroll>
-      {/* Floating Filter Ball */}
-      <FloatingFilterBall
-        album={props.album}
-        selectedCamera={selectedCamera}
-        selectedLens={selectedLens}
-        onCameraChange={handleCameraChange}
-        onLensChange={handleLensChange}
-        onReset={handleReset}
-      />
     </>
   )
 }
